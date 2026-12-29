@@ -37,6 +37,42 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/mentoring/"/>
   </url>
   <url>
+    <loc>https://hilmansw.github.io/mentoring/fast-track/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/mentoring/fast-track/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/mentoring/fast-track/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/mentoring/fast-track/"/>
+  </url>
+  <url>
+    <loc>https://hilmansw.github.io/en/mentoring/fast-track/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/mentoring/fast-track/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/mentoring/fast-track/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/mentoring/fast-track/"/>
+  </url>
+  <url>
+    <loc>https://hilmansw.github.io/mentoring/pro-session/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/mentoring/pro-session/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/mentoring/pro-session/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/mentoring/pro-session/"/>
+  </url>
+  <url>
+    <loc>https://hilmansw.github.io/en/mentoring/pro-session/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/mentoring/pro-session/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/mentoring/pro-session/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/mentoring/pro-session/"/>
+  </url>
+  <url>
+    <loc>https://hilmansw.github.io/mentoring/special-starter/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/mentoring/special-starter/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/mentoring/special-starter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/mentoring/special-starter/"/>
+  </url>
+  <url>
+    <loc>https://hilmansw.github.io/en/mentoring/special-starter/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/mentoring/special-starter/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/mentoring/special-starter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/mentoring/special-starter/"/>
+  </url>
+  <url>
     <loc>https://hilmansw.github.io/talks/</loc>
     <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/talks/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/talks/"/>
