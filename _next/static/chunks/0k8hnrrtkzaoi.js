@@ -1,0 +1,9 @@
+__turbopack_load_page_chunks__("/open-class", [
+  "static/chunks/20o6bzci489rh.js",
+  "static/chunks/011jorn7ii4op.js",
+  "static/chunks/05zps1jftb_r0.js",
+  "static/chunks/0h3zqb3e4yj9c.js",
+  "static/chunks/0mu11mcy7pbjz.js",
+  "static/chunks/13kqu5xlg5wwv.js",
+  "static/chunks/turbopack-27u243h3tbor7.js"
+])
