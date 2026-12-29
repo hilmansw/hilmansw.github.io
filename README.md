@@ -15,6 +15,7 @@ Setiap halaman tersedia dalam bahasa Indonesia dan Inggris.
 | Tentang | Pengalaman, pendidikan, mata kuliah, keahlian, dan penghargaan | [Buka](https://hilmansw.github.io/about/) | [Open](https://hilmansw.github.io/en/about/) |
 | Mentoring | Tiga paket mentoring 1-on-1, FAQ, dan formulir pendaftaran | [Buka](https://hilmansw.github.io/mentoring/) | [Open](https://hilmansw.github.io/en/mentoring/) |
 | Presentasi | 19 seminar, webinar, workshop, dan kelas | [Buka](https://hilmansw.github.io/talks/) | [Open](https://hilmansw.github.io/en/talks/) |
+| Open Class | Tiga Open Class dan pelatihan untuk perusahaan dan pemerintahan | [Buka](https://hilmansw.github.io/open-class/) | [Open](https://hilmansw.github.io/en/open-class/) |
 | Sertifikasi | 6 sertifikasi di bidang AI, data science, dan jaringan | [Buka](https://hilmansw.github.io/certifications/) | [Open](https://hilmansw.github.io/en/certifications/) |
 | Publikasi | 7 artikel jurnal, termasuk di jurnal Scopus Q2 dan SINTA | [Buka](https://hilmansw.github.io/publications/) | [Open](https://hilmansw.github.io/en/publications/) |
 
@@ -44,7 +45,7 @@ Repositori ini hanya berisi hasil build. Kode sumbernya tidak ada di sini. Perub
 
 | Path | Isi |
 | --- | --- |
-| `index.html`, `about/`, `mentoring/`, `talks/`, `certifications/`, `publications/` | Halaman bahasa Indonesia |
+| `index.html`, `about/`, `mentoring/`, `talks/`, `open-class/`, `certifications/`, `publications/` | Halaman bahasa Indonesia |
 | `en/` | Halaman bahasa Inggris |
 | `404.html` | Halaman saat alamat tidak ditemukan |
 | `_next/` | JavaScript, CSS, dan font hasil build |
