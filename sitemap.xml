@@ -61,6 +61,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/open-class/"/>
   </url>
   <url>
+    <loc>https://hilmansw.github.io/collaborate/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/collaborate/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/collaborate/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/collaborate/"/>
+  </url>
+  <url>
+    <loc>https://hilmansw.github.io/en/collaborate/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/collaborate/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/collaborate/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/collaborate/"/>
+  </url>
+  <url>
     <loc>https://hilmansw.github.io/certifications/</loc>
     <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/certifications/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/certifications/"/>
