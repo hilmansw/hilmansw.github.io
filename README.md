@@ -16,6 +16,7 @@ Setiap halaman tersedia dalam bahasa Indonesia dan Inggris.
 | Mentoring | Tiga paket mentoring 1-on-1, FAQ, dan formulir pendaftaran | [Buka](https://hilmansw.github.io/mentoring/) | [Open](https://hilmansw.github.io/en/mentoring/) |
 | Presentasi | 19 seminar, webinar, workshop, dan kelas | [Buka](https://hilmansw.github.io/talks/) | [Open](https://hilmansw.github.io/en/talks/) |
 | Sertifikasi | 6 sertifikasi di bidang AI, data science, dan jaringan | [Buka](https://hilmansw.github.io/certifications/) | [Open](https://hilmansw.github.io/en/certifications/) |
+| Publikasi | 5 artikel jurnal terindeks Scopus Q2 dan SINTA | [Buka](https://hilmansw.github.io/publications/) | [Open](https://hilmansw.github.io/en/publications/) |
 
 ## Fitur
 
@@ -43,7 +44,7 @@ Repositori ini hanya berisi hasil build. Kode sumbernya tidak ada di sini. Perub
 
 | Path | Isi |
 | --- | --- |
-| `index.html`, `about/`, `mentoring/`, `talks/`, `certifications/` | Halaman bahasa Indonesia |
+| `index.html`, `about/`, `mentoring/`, `talks/`, `certifications/`, `publications/` | Halaman bahasa Indonesia |
 | `en/` | Halaman bahasa Inggris |
 | `404.html` | Halaman saat alamat tidak ditemukan |
 | `_next/` | JavaScript, CSS, dan font hasil build |
@@ -51,8 +52,6 @@ Repositori ini hanya berisi hasil build. Kode sumbernya tidak ada di sini. Perub
 | `.nojekyll` | Membuat GitHub Pages ikut menyajikan folder `_next/`. Jangan dihapus. |
 
 Situs diterbitkan dengan GitHub Pages dari branch `main`, folder root. Setiap push ke `main` memperbarui situs dalam beberapa menit.
-
-Situs versi sebelumnya ada di https://hilmansw.github.io/profile/.
 
 ## Kontak
 

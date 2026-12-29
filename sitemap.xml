@@ -60,4 +60,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/certifications/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/certifications/"/>
   </url>
+  <url>
+    <loc>https://hilmansw.github.io/publications/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/publications/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/publications/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/publications/"/>
+  </url>
+  <url>
+    <loc>https://hilmansw.github.io/en/publications/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/publications/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/publications/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/publications/"/>
+  </url>
 </urlset>
