@@ -1,8 +1,8 @@
 __turbopack_load_page_chunks__("/en/certifications", [
   "static/chunks/1p7gsbp4-6l8e.js",
-  "static/chunks/36gcy5lws8ktb.js",
+  "static/chunks/057rmbx-emjn4.js",
   "static/chunks/3h_6ht_x18n0e.js",
   "static/chunks/13kqu5xlg5wwv.js",
-  "static/chunks/11mk3f7cxm_6q.js",
+  "static/chunks/1f2ikkxxfvp2p.js",
   "static/chunks/turbopack-27u243h3tbor7.js"
 ])
