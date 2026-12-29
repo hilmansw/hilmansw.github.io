@@ -1,8 +1,8 @@
-__turbopack_load_page_chunks__("/talks", [
-  "static/chunks/1hoxb3df-w_ln.js",
+__turbopack_load_page_chunks__("/en/talks", [
+  "static/chunks/1n-6_dx22rj54.js",
   "static/chunks/2zn01hyf1l1av.js",
   "static/chunks/3h_6ht_x18n0e.js",
   "static/chunks/13kqu5xlg5wwv.js",
-  "static/chunks/08l56j673wlym.js",
+  "static/chunks/2a535mfuwnmeh.js",
   "static/chunks/turbopack-27u243h3tbor7.js"
 ])
