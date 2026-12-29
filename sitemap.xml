@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://hilmansw.github.io/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/"/>
+  </url>
+  <url>
+    <loc>https://hilmansw.github.io/en/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/"/>
+  </url>
+  <url>
+    <loc>https://hilmansw.github.io/about/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/about/"/>
+  </url>
+  <url>
+    <loc>https://hilmansw.github.io/en/about/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/about/"/>
+  </url>
+  <url>
+    <loc>https://hilmansw.github.io/mentoring/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/mentoring/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/mentoring/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/mentoring/"/>
+  </url>
+  <url>
+    <loc>https://hilmansw.github.io/en/mentoring/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/mentoring/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/mentoring/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/mentoring/"/>
+  </url>
+  <url>
+    <loc>https://hilmansw.github.io/talks/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/talks/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/talks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/talks/"/>
+  </url>
+  <url>
+    <loc>https://hilmansw.github.io/en/talks/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/talks/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/talks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/talks/"/>
+  </url>
+  <url>
+    <loc>https://hilmansw.github.io/certifications/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/certifications/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/certifications/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/certifications/"/>
+  </url>
+  <url>
+    <loc>https://hilmansw.github.io/en/certifications/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/certifications/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/certifications/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/certifications/"/>
+  </url>
+</urlset>
