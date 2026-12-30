@@ -1,6 +1,6 @@
-__turbopack_load_page_chunks__("/mentoring", [
-  "static/chunks/1q12a24d-qfdb.js",
-  "static/chunks/2p5t3q5veuo1e.js",
+__turbopack_load_page_chunks__("/en/about", [
+  "static/chunks/3a6-ti8qbadca.js",
+  "static/chunks/0v5l4n0g3qd3r.js",
   "static/chunks/1scgh51rodbz7.js",
   "static/chunks/0h3zqb3e4yj9c.js",
   "static/chunks/03qkwaf3jrstq.js",
