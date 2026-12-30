@@ -1,6 +1,7 @@
-__turbopack_load_page_chunks__("/en/collaborate", [
-  "static/chunks/1ck09bux2j77n.js",
-  "static/chunks/3jsctvdmwg479.js",
+__turbopack_load_page_chunks__("/about", [
+  "static/chunks/3stexm4a9a8pf.js",
+  "static/chunks/1q7xrz8bppa7s.js",
+  "static/chunks/1scgh51rodbz7.js",
   "static/chunks/0h3zqb3e4yj9c.js",
   "static/chunks/03qkwaf3jrstq.js",
   "static/chunks/2msoz126is31a.js",
