@@ -1,10 +1,9 @@
-__turbopack_load_page_chunks__("/open-class", [
-  "static/chunks/20o6bzci489rh.js",
+__turbopack_load_page_chunks__("/mentoring", [
+  "static/chunks/1q12a24d-qfdb.js",
+  "static/chunks/0weosv69g1jr1.js",
   "static/chunks/1scgh51rodbz7.js",
-  "static/chunks/2apqmusr15mmc.js",
   "static/chunks/0h3zqb3e4yj9c.js",
   "static/chunks/03qkwaf3jrstq.js",
   "static/chunks/2msoz126is31a.js",
-  "static/chunks/1bpaxryn4sdbd.js",
   "static/chunks/turbopack-27u243h3tbor7.js"
 ])

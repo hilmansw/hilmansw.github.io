@@ -1,6 +1,6 @@
-__turbopack_load_page_chunks__("/en/talks", [
-  "static/chunks/2u6754kt_5olj.js",
-  "static/chunks/2apqmusr15mmc.js",
+__turbopack_load_page_chunks__("/en/certifications", [
+  "static/chunks/1p7gsbp4-6l8e.js",
+  "static/chunks/2p-x0j5u2kkuc.js",
   "static/chunks/0h3zqb3e4yj9c.js",
   "static/chunks/03qkwaf3jrstq.js",
   "static/chunks/2msoz126is31a.js",
