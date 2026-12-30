@@ -97,6 +97,42 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/open-class/"/>
   </url>
   <url>
+    <loc>https://hilmansw.github.io/open-class/data-analytics/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/open-class/data-analytics/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/open-class/data-analytics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/open-class/data-analytics/"/>
+  </url>
+  <url>
+    <loc>https://hilmansw.github.io/en/open-class/data-analytics/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/open-class/data-analytics/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/open-class/data-analytics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/open-class/data-analytics/"/>
+  </url>
+  <url>
+    <loc>https://hilmansw.github.io/open-class/content-creation/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/open-class/content-creation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/open-class/content-creation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/open-class/content-creation/"/>
+  </url>
+  <url>
+    <loc>https://hilmansw.github.io/en/open-class/content-creation/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/open-class/content-creation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/open-class/content-creation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/open-class/content-creation/"/>
+  </url>
+  <url>
+    <loc>https://hilmansw.github.io/open-class/web-design/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/open-class/web-design/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/open-class/web-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/open-class/web-design/"/>
+  </url>
+  <url>
+    <loc>https://hilmansw.github.io/en/open-class/web-design/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/open-class/web-design/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/open-class/web-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hilmansw.github.io/open-class/web-design/"/>
+  </url>
+  <url>
     <loc>https://hilmansw.github.io/collaborate/</loc>
     <xhtml:link rel="alternate" hreflang="id" href="https://hilmansw.github.io/collaborate/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hilmansw.github.io/en/collaborate/"/>
