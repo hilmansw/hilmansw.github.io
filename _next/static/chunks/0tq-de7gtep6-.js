@@ -1,8 +1,8 @@
 __turbopack_load_page_chunks__("/open-class/data-analytics", [
-  "static/chunks/319mt5sruccv8.js",
-  "static/chunks/00e8cycm73qht.js",
-  "static/chunks/03qkwaf3jrstq.js",
+  "static/chunks/0w3y-merjj1im.js",
+  "static/chunks/097g60474ypq1.js",
   "static/chunks/0h3zqb3e4yj9c.js",
+  "static/chunks/03qkwaf3jrstq.js",
   "static/chunks/271xa-bii3h6y.js",
   "static/chunks/turbopack-27u243h3tbor7.js"
 ])

@@ -1,10 +1,10 @@
-__turbopack_load_page_chunks__("/open-class", [
-  "static/chunks/20o6bzci489rh.js",
+__turbopack_load_page_chunks__("/", [
+  "static/chunks/36zq75ch1tuqj.js",
+  "static/chunks/3oxps_k38hrg_.js",
   "static/chunks/1scgh51rodbz7.js",
-  "static/chunks/0qelmva-0edp4.js",
   "static/chunks/0h3zqb3e4yj9c.js",
   "static/chunks/03qkwaf3jrstq.js",
   "static/chunks/271xa-bii3h6y.js",
-  "static/chunks/0u-bb8ev5dugv.js",
+  "static/chunks/1eowjqz-iq1je.js",
   "static/chunks/turbopack-27u243h3tbor7.js"
 ])
