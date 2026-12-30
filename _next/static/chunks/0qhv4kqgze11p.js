@@ -1,8 +1,0 @@
-__turbopack_load_page_chunks__("/en/mentoring/pro-session", [
-  "static/chunks/0s_fuz_w181wq.js",
-  "static/chunks/11pbktzp-w5uw.js",
-  "static/chunks/0h3zqb3e4yj9c.js",
-  "static/chunks/03qkwaf3jrstq.js",
-  "static/chunks/0k11m5-7567s9.js",
-  "static/chunks/turbopack-27u243h3tbor7.js"
-])
