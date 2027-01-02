@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hilmansw.github.io/sitemap.xml
+Sitemap: https://hilman.indo.dev/sitemap.xml

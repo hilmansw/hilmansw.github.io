@@ -2,7 +2,7 @@
 
 Website pribadi Hilman Singgih Wicaksana, IT Educator and Data Science & AI Trainer.
 
-**Buka situs:** https://hilmansw.github.io ([English](https://hilmansw.github.io/en/))
+**Buka situs:** https://hilman.indo.dev ([English](https://hilman.indo.dev/en/))
 
 ## Fitur
 
@@ -18,4 +18,4 @@ Next.js, React, TypeScript, Tailwind CSS, Framer Motion, dan Lottie.
 
 ## Kontak
 
-Untuk kerja sama atau pertanyaan, silakan hubungi lewat [halaman kontak](https://hilmansw.github.io/#contact).
+Untuk kerja sama atau pertanyaan, silakan hubungi lewat [halaman kontak](https://hilman.indo.dev/#contact).
